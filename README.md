@@ -14,7 +14,7 @@ A modern, responsive portfolio website showcasing my skills, projects, and exper
 - **Interactive Elements**: Smooth animations and transitions
 - **Project Showcase**: Highlighting my best work
 - **Contact Form**: Easy way to get in touch
-- **Social Media Integration**: Links to all my profiles
+- **Social Media Integration**: Links to all my profiles 
 
 ## 🛠 Technologies Used
 
