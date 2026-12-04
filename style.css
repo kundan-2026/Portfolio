@@ -348,7 +348,7 @@ h3 {
 .home-image img {
   max-width: 100%;
   height: auto;
-  border-radius: 10px;
+  border-radius: 1000px;
   animation: float 6s ease-in-out infinite;
 }
 
